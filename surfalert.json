@@ -1,0 +1,567 @@
+{
+ "generated": "2027-01-02T17:00+01:00",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "name": "zo"
+  },
+  {
+   "date": "2027-01-04",
+   "name": "ma"
+  },
+  {
+   "date": "2027-01-05",
+   "name": "di"
+  },
+  {
+   "date": "2027-01-06",
+   "name": "wo"
+  },
+  {
+   "date": "2027-01-07",
+   "name": "do"
+  }
+ ],
+ "labels": {
+  "1": "niet surfbaar",
+  "2": "matig",
+  "3": "surfbaar",
+  "4": "goed",
+  "5": "epic"
+ },
+ "spots": [
+  {
+   "id": "domburg",
+   "name": "Domburg",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 3,
+     "label": "surfbaar",
+     "time": "08:00",
+     "hs": 0.8,
+     "t": 8.3,
+     "swell": "NNW",
+     "wind": "W",
+     "wind_kmh": 17,
+     "wind_class": "side-onshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 3,
+     "label": "surfbaar",
+     "time": "12:00",
+     "hs": 0.8,
+     "t": 7.3,
+     "swell": "NNW",
+     "wind": "NW",
+     "wind_kmh": 10,
+     "wind_class": "onshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 2,
+     "label": "matig",
+     "time": "09:00",
+     "hs": 0.54,
+     "t": 3.4,
+     "swell": "ZZW",
+     "wind": "Z",
+     "wind_kmh": 23,
+     "wind_class": "offshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 0.74,
+     "t": 5.3,
+     "swell": "W",
+     "wind": "W",
+     "wind_kmh": 26,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 0.78,
+     "t": 5.1,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 25,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  },
+  {
+   "id": "hoek-van-holland",
+   "name": "Hoek van Holland",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 3,
+     "label": "surfbaar",
+     "time": "15:00",
+     "hs": 1.78,
+     "t": 5.7,
+     "swell": "W",
+     "wind": "ZW",
+     "wind_kmh": 23,
+     "wind_class": "side",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 4,
+     "label": "goed",
+     "time": "15:00",
+     "hs": 1.54,
+     "t": 7.2,
+     "swell": "NNW",
+     "wind": "NNW",
+     "wind_kmh": 9,
+     "wind_class": "side-onshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "16:00",
+     "hs": 1.84,
+     "t": 6.0,
+     "swell": "ZW",
+     "wind": "Z",
+     "wind_kmh": 29,
+     "wind_class": "side",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 2,
+     "label": "matig",
+     "time": "15:00",
+     "hs": 1.7,
+     "t": 5.9,
+     "swell": "W",
+     "wind": "WZW",
+     "wind_kmh": 26,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 2,
+     "label": "matig",
+     "time": "14:00",
+     "hs": 1.76,
+     "t": 5.8,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 24,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  },
+  {
+   "id": "maasvlakte",
+   "name": "Maasvlakte",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 2,
+     "label": "matig",
+     "time": "10:00",
+     "hs": 1.82,
+     "t": 8.1,
+     "swell": "NW",
+     "wind": "W",
+     "wind_kmh": 28,
+     "wind_class": "side-onshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 3,
+     "label": "surfbaar",
+     "time": "13:00",
+     "hs": 1.62,
+     "t": 7.5,
+     "swell": "NNW",
+     "wind": "N",
+     "wind_kmh": 16,
+     "wind_class": "side-onshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "16:00",
+     "hs": 1.84,
+     "t": 6.0,
+     "swell": "ZW",
+     "wind": "Z",
+     "wind_kmh": 37,
+     "wind_class": "side",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "15:00",
+     "hs": 1.7,
+     "t": 5.9,
+     "swell": "W",
+     "wind": "WZW",
+     "wind_kmh": 32,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 1.76,
+     "t": 5.8,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 32,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  },
+  {
+   "id": "scheveningen",
+   "name": "Scheveningen",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 3,
+     "label": "surfbaar",
+     "time": "15:00",
+     "hs": 1.84,
+     "t": 5.7,
+     "swell": "W",
+     "wind": "ZW",
+     "wind_kmh": 23,
+     "wind_class": "side",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 4,
+     "label": "goed",
+     "time": "13:00",
+     "hs": 1.44,
+     "t": 7.4,
+     "swell": "NW",
+     "wind": "NNW",
+     "wind_kmh": 7,
+     "wind_class": "side-onshore",
+     "sure": true,
+     "window": "12-16"
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "16:00",
+     "hs": 1.86,
+     "t": 6.7,
+     "swell": "ZW",
+     "wind": "Z",
+     "wind_kmh": 28,
+     "wind_class": "side",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 1.84,
+     "t": 5.9,
+     "swell": "W",
+     "wind": "WZW",
+     "wind_kmh": 28,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 2,
+     "label": "matig",
+     "time": "13:00",
+     "hs": 1.94,
+     "t": 6.1,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 26,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  },
+  {
+   "id": "noordwijk",
+   "name": "Noordwijk",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 2,
+     "label": "matig",
+     "time": "09:00",
+     "hs": 1.97,
+     "t": 8.1,
+     "swell": "NW",
+     "wind": "WNW",
+     "wind_kmh": 22,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 4,
+     "label": "goed",
+     "time": "13:00",
+     "hs": 1.44,
+     "t": 7.4,
+     "swell": "NW",
+     "wind": "NNO",
+     "wind_kmh": 9,
+     "wind_class": "side",
+     "sure": false,
+     "window": "12-16"
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "16:00",
+     "hs": 1.86,
+     "t": 6.7,
+     "swell": "ZW",
+     "wind": "Z",
+     "wind_kmh": 27,
+     "wind_class": "side",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 2,
+     "label": "matig",
+     "time": "13:00",
+     "hs": 1.84,
+     "t": 5.9,
+     "swell": "W",
+     "wind": "WZW",
+     "wind_kmh": 29,
+     "wind_class": "side-onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 2,
+     "label": "matig",
+     "time": "14:00",
+     "hs": 1.92,
+     "t": 6.2,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 25,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  },
+  {
+   "id": "zandvoort",
+   "name": "Zandvoort",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 2,
+     "label": "matig",
+     "time": "10:00",
+     "hs": 1.98,
+     "t": 7.8,
+     "swell": "NW",
+     "wind": "W",
+     "wind_kmh": 22,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 3,
+     "label": "surfbaar",
+     "time": "13:00",
+     "hs": 1.6,
+     "t": 7.3,
+     "swell": "NNW",
+     "wind": "N",
+     "wind_kmh": 8,
+     "wind_class": "side",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "16:00",
+     "hs": 2.56,
+     "t": 6.8,
+     "swell": "ZW",
+     "wind": "Z",
+     "wind_kmh": 30,
+     "wind_class": "side",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 2.04,
+     "t": 6.0,
+     "swell": "W",
+     "wind": "WZW",
+     "wind_kmh": 34,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 2.22,
+     "t": 6.2,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 32,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  },
+  {
+   "id": "wijk-aan-zee",
+   "name": "Wijk aan Zee",
+   "days": [
+    {
+     "date": "2027-01-03",
+     "rating": 2,
+     "label": "matig",
+     "time": "10:00",
+     "hs": 1.98,
+     "t": 7.8,
+     "swell": "NW",
+     "wind": "W",
+     "wind_kmh": 22,
+     "wind_class": "onshore",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-04",
+     "rating": 4,
+     "label": "goed",
+     "time": "13:00",
+     "hs": 1.6,
+     "t": 7.3,
+     "swell": "NNW",
+     "wind": "NNO",
+     "wind_kmh": 9,
+     "wind_class": "side",
+     "sure": true,
+     "window": "13-15"
+    },
+    {
+     "date": "2027-01-05",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "16:00",
+     "hs": 2.56,
+     "t": 6.8,
+     "swell": "ZW",
+     "wind": "Z",
+     "wind_kmh": 40,
+     "wind_class": "side",
+     "sure": true,
+     "window": null
+    },
+    {
+     "date": "2027-01-06",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 2.04,
+     "t": 6.0,
+     "swell": "W",
+     "wind": "WZW",
+     "wind_kmh": 40,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    },
+    {
+     "date": "2027-01-07",
+     "rating": 1,
+     "label": "niet surfbaar",
+     "time": "13:00",
+     "hs": 2.22,
+     "t": 6.2,
+     "swell": "WNW",
+     "wind": "W",
+     "wind_kmh": 38,
+     "wind_class": "onshore",
+     "sure": false,
+     "window": null
+    }
+   ]
+  }
+ ],
+ "source": "WannaSurf surfalert, data Open-Meteo (CC BY 4.0), Rijkswaterstaat"
+}
